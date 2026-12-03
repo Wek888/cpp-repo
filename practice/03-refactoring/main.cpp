@@ -1,5 +1,9 @@
 #include <iostream>
 
+using Moisture = int;
+using OperationCount = int;
+using WaterLiters = int;
+
 int g_moisture{0};
 bool g_valveOpen{false};
 int g_operations{0};
